@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="vbtm_spawnersizecap"
+version="1.0.0"
+displayName="VBTM Spawner Size Cap"
+authors="WBMJunior"
+description='''
+Mobs that come out of a spawner or trial spawner are capped at 100% size. Apotheosis' elites (e.g. Craig the goat at
++300% scale) and Improved Mobs' difficulty attributes can hand spawner mobs a large generic.scale modifier; inside a
+spawner enclosure a giant mob clips into the walls and Improved Mobs' block-breaking AI then eats the enclosure.
+The mob keeps every other buff; only scale modifiers above 1.0 are removed. No mixins. Identical jar on client and server.
+'''
+displayTest="IGNORE_ALL_VERSION"
+[[dependencies.vbtm_spawnersizecap]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.0,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.vbtm_spawnersizecap]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
