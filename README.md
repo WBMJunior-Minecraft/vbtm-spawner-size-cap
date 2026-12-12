@@ -16,4 +16,8 @@ removed modifier ids. No mixins, no dependencies, same jar on client and server.
 
 `-Dvbtm.sizecap.testAll=true` treats every spawn type as a spawner (test servers only).
 
-Build: `gradle build` (ModDevGradle 2.0, Java 21). MIT.
+Build: `gradle build` (ModDevGradle 2.0, Java 21).
+
+## License
+
+LGPL-3.0-only. See [LICENSE.md](LICENSE.md) and [COPYING](COPYING). By Wesley and Claude.
